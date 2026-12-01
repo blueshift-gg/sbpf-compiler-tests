@@ -18,11 +18,11 @@ pointer-table = { path = "programs/pointer-table" }
 const-rodata = { path = "programs/const-rodata" }
 input-loads = { path = "programs/input-loads" }
 jmp32 = { path = "programs/jmp32" }
-stack-args-six = { path = "programs/stack-args-six" }
 panic-text-unlikely = { path = "programs/panic-text-unlikely" }
 dfe-recursive = { path = "programs/dfe-recursive" }
 error-handling = { path = "programs/error-handling" }
 counter = { path = "programs/counter" }
+calling-conventions = { path = "programs/calling-conventions" }
 
 [lints]
 workspace = true
