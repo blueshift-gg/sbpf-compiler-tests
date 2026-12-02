@@ -13,5 +13,5 @@ workspace = true
 [dependencies]
 pinocchio = "0.11"
 
-[dev-dependencies]
+[target.'cfg(not(any(target_arch = "bpf", target_os = "solana")))'.dependencies]
 harness = { workspace = true }

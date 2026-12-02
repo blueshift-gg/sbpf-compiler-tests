@@ -13,6 +13,7 @@ resolver = "2"
 [dependencies]
 harness = { workspace = true }
 clap = { workspace = true }
+alloc = { path = "programs/alloc" }
 function-pointer = { path = "programs/function-pointer" }
 pointer-table = { path = "programs/pointer-table" }
 const-rodata = { path = "programs/const-rodata" }
