@@ -294,6 +294,70 @@
           "expected_compute_units": 88
         }
       ]
+    },
+    {
+      "name": "const-generics",
+      "benchmarks": [
+        {
+          "name": "bench-const-generics-n16",
+          "expected_compute_units": 211
+        },
+        {
+          "name": "bench-const-generics-n64",
+          "expected_compute_units": 2056
+        }
+      ]
+    },
+    {
+      "name": "cell",
+      "benchmarks": [
+        {
+          "name": "bench-cell-loop",
+          "expected_compute_units": 709
+        }
+      ]
+    },
+    {
+      "name": "closures-iterators",
+      "benchmarks": [
+        {
+          "name": "bench-closures-fnmut",
+          "expected_compute_units": 26
+        },
+        {
+          "name": "bench-closures-returned",
+          "expected_compute_units": 19
+        },
+        {
+          "name": "bench-iterators-chain",
+          "expected_compute_units": 2398
+        },
+        {
+          "name": "bench-iterators-dyn",
+          "expected_compute_units": 1338
+        }
+      ]
+    },
+    {
+      "name": "strings",
+      "benchmarks": [
+        {
+          "name": "bench-fmt-write-int",
+          "expected_compute_units": 267
+        },
+        {
+          "name": "bench-fmt-write-multi",
+          "expected_compute_units": 1178
+        },
+        {
+          "name": "bench-string-lookup",
+          "expected_compute_units": 171
+        },
+        {
+          "name": "bench-string-search",
+          "expected_compute_units": 46
+        }
+      ]
     }
   ]
 }

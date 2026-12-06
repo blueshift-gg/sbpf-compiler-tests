@@ -24,6 +24,10 @@ dfe-recursive = { path = "programs/dfe-recursive" }
 error-handling = { path = "programs/error-handling" }
 counter = { path = "programs/counter" }
 calling-conventions = { path = "programs/calling-conventions" }
+const-generics = { path = "programs/const-generics" }
+cell = { path = "programs/cell" }
+closures-iterators = { path = "programs/closures-iterators" }
+strings = { path = "programs/strings" }
 
 [lints]
 workspace = true

@@ -1183,6 +1183,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "cell"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
+
+[[package]]
 name = "cfg-if"
 version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1287,6 +1294,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486"
 
 [[package]]
+name = "closures-iterators"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
+
+[[package]]
 name = "cmov"
 version = "0.5.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1367,6 +1381,13 @@ dependencies = [
  "libc",
  "unicode-width",
  "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "const-generics"
+version = "0.1.0"
+dependencies = [
+ "harness",
 ]
 
 [[package]]
@@ -4710,7 +4731,10 @@ version = "0.1.0"
 dependencies = [
  "alloc",
  "calling-conventions",
+ "cell",
  "clap",
+ "closures-iterators",
+ "const-generics",
  "const-rodata",
  "counter",
  "dfe-recursive",
@@ -4722,6 +4746,7 @@ dependencies = [
  "panic-text-unlikely",
  "pointer-table",
  "serde_json",
+ "strings",
 ]
 
 [[package]]
@@ -8200,6 +8225,13 @@ name = "static_assertions"
 version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
+
+[[package]]
+name = "strings"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
 
 [[package]]
 name = "strsim"
