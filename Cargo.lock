@@ -4708,6 +4708,7 @@ dependencies = [
 name = "sbpf-compiler-tests"
 version = "0.1.0"
 dependencies = [
+ "alloc",
  "calling-conventions",
  "clap",
  "const-rodata",

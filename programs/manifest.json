@@ -127,7 +127,45 @@
     },
     {
       "name": "alloc",
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "bench-alloc-box",
+          "expected_compute_units": 41
+        },
+        {
+          "name": "bench-alloc-vec-growth",
+          "expected_compute_units": 1837
+        },
+        {
+          "name": "bench-alloc-string",
+          "expected_compute_units": 1148
+        },
+        {
+          "name": "bench-alloc-boxed-slice",
+          "expected_compute_units": 167
+        },
+        {
+          "name": "bench-alloc-aligned",
+          "expected_compute_units": 287
+        },
+        {
+          "name": "bench-alloc-allocation-failure",
+          "expected_compute_units": 63
+        },
+        {
+          "name": "bench-alloc-boundary",
+          "expected_compute_units": 64
+        },
+        {
+          "name": "bench-alloc-exhaustion",
+          "expected_compute_units": 143,
+          "expected_error": "Program failed to complete"
+        },
+        {
+          "name": "bench-alloc-zeroed",
+          "expected_compute_units": 496
+        }
+      ]
     },
     {
       "name": "error-handling",
