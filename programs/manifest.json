@@ -117,6 +117,10 @@
       "benchmarks": []
     },
     {
+      "name": "inline-asm",
+      "benchmarks": []
+    },
+    {
       "name": "dfe-recursive",
       "benchmarks": [
         {
