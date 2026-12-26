@@ -41,6 +41,10 @@
       "benchmarks": []
     },
     {
+      "name": "rodata-end-pointer",
+      "benchmarks": []
+    },
+    {
       "name": "const-rodata",
       "benchmarks": [
         {
