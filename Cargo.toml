@@ -28,6 +28,9 @@ const-generics = { path = "programs/const-generics" }
 cell = { path = "programs/cell" }
 closures-iterators = { path = "programs/closures-iterators" }
 strings = { path = "programs/strings" }
+scheduler-repros = { path = "programs/scheduler-repros" }
+address-loops = { path = "programs/address-loops" }
+shake-codegen = { path = "programs/shake-codegen" }
 
 [lints]
 workspace = true
