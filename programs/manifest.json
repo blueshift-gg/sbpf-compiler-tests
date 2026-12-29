@@ -378,6 +378,53 @@
           "expected_compute_units": 46
         }
       ]
+    },
+    {
+      "name": "scheduler-repros",
+      "benchmarks": [
+        {
+          "name": "bench-batch-sum",
+          "expected_compute_units": 145
+        },
+        {
+          "name": "bench-weighted-scores",
+          "expected_compute_units": 197
+        },
+        {
+          "name": "bench-shared-update",
+          "expected_compute_units": 157
+        },
+        {
+          "name": "bench-two-pass-stencil",
+          "expected_compute_units": 178
+        }
+      ]
+    },
+    {
+      "name": "address-loops",
+      "benchmarks": [
+        {
+          "name": "bench-address-loop-small",
+          "expected_compute_units": 6485
+        },
+        {
+          "name": "bench-address-loop-large",
+          "expected_compute_units": 102442
+        }
+      ]
+    },
+    {
+      "name": "shake-codegen",
+      "benchmarks": [
+        {
+          "name": "bench-shake256-empty",
+          "expected_compute_units": 10391
+        },
+        {
+          "name": "bench-shake256-multiblock",
+          "expected_compute_units": 31859
+        }
+      ]
     }
   ]
 }

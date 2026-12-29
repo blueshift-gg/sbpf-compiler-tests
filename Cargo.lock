@@ -13,6 +13,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "address-loops"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
+
+[[package]]
 name = "adler2"
 version = "2.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4765,6 +4772,7 @@ dependencies = [
 name = "sbpf-compiler-tests"
 version = "0.1.0"
 dependencies = [
+ "address-loops",
  "alloc",
  "calling-conventions",
  "cell",
@@ -4781,7 +4789,9 @@ dependencies = [
  "jmp32",
  "panic-text-unlikely",
  "pointer-table",
+ "scheduler-repros",
  "serde_json",
+ "shake-codegen",
  "strings",
 ]
 
@@ -4792,6 +4802,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "91c1b7e4904c873ef0710c1f407dde2e6287de2bebc1bbbf7d430bb7cbffd939"
 dependencies = [
  "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "scheduler-repros"
+version = "0.1.0"
+dependencies = [
+ "harness",
 ]
 
 [[package]]
@@ -4990,6 +5007,14 @@ checksum = "77fd7028345d415a4034cf8777cd4f8ab1851274233b45f84e3d955502d93874"
 dependencies = [
  "digest 0.10.7",
  "keccak",
+]
+
+[[package]]
+name = "shake-codegen"
+version = "0.1.0"
+dependencies = [
+ "harness",
+ "solana-shake",
 ]
 
 [[package]]
@@ -7104,6 +7129,12 @@ dependencies = [
  "solana-define-syscall 5.2.0",
  "solana-hash-512",
 ]
+
+[[package]]
+name = "solana-shake"
+version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "01afca2d63fff9bb19b61ee09ecc0a7a570b949aee24544d4dc4301a78887d06"
 
 [[package]]
 name = "solana-short-vec"
